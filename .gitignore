@@ -1,0 +1,47 @@
+# Node.js
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+/dist/
+/build/
+
+# Dependency directories
+backend/node_modules/
+frontend/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Misc
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+
+# Tailwind CSS
+frontend/.tailwind-cache/
+
+# Coverage
+coverage/
+
+# Others
+*.pid
+*.seed
+*.tgz
+
+# Ignore setup.js output
+setup-output/
